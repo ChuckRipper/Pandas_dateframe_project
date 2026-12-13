@@ -426,3 +426,6 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Dane zrodlowe (Kaggle, NBP) i pliki posrednie - trzymane lokalnie
+dane/
